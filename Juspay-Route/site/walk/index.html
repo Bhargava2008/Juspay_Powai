@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Walk to the Juspay office</title><link rel="stylesheet" href="walk.css"></head><body>
+<canvas id="v" tabindex="0" aria-label="3D view of the building. Drag to look, tap the floor or use the arrow keys to walk."></canvas><div class="vig"></div><div id="ring"></div>
+<header id="name" class="pill"><b id="zn">Ground floor reception</b><span id="zf">Prudential, Downtown Powai</span></header>
+<button id="mapb" class="pill" aria-label="Floor map"><canvas id="m"></canvas></button>
+<div id="floors" class="pill" role="group" aria-label="Floor"><button data-f="3">3</button><button data-f="g">G</button></div>
+<div id="here" class="pill" role="status"></div>
+<div id="act" class="pill"><div><b></b><span></span></div><button class="main"></button></div>
+<div id="card" class="pill"><img alt=""><button id="cx" aria-label="Close">✕</button><div><b></b><p></p></div></div>
+<div id="places" class="pill"></div>
+<nav id="bar" class="pill"><button class="main" id="bt">Guide me to Juspay</button><button id="bp" aria-expanded="false">Places</button><a class="btn" id="ba" href="../ar/">AR on your phone</a><button id="bf">Full screen</button></nav>
+<div id="qrp" class="pill" role="dialog" aria-label="AR on your phone"><button id="qx" aria-label="Close">✕</button><canvas id="qr"></canvas><b>AR on your phone</b><p id="qt">Scan this with your iPhone or Android phone. Arrows on the real floor then lead you to Juspay.</p></div>
+<div id="tour" class="pill"><u><i></i></u><div class="r"><span id="tn"></span><button id="tp">Pause</button><button id="tx">Stop</button></div></div>
+<div id="lift" aria-hidden="true"><div class="cab"></div><div class="d l"></div><div class="d r"></div><div class="disp"><i></i><b>G</b></div></div>
+<div id="load"><div class="pill"><p id="lt">Opening the building…</p><u><i id="lb"></i></u></div></div>
+<script src="playcanvas.min.js"></script><script type="module" src="walk.js"></script></body></html>

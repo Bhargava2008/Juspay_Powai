@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Powai Office · 3D model tour</title>
+<style>
+:root{--ink:#16181a;--panel:rgba(20,22,24,.86);--line:rgba(255,255,255,.13);--text:#f5f3ef;--dim:#b9b6af;--go:#f2b544}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#0e0f10;overflow:hidden;font:500 14px/1.35 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;color:var(--text);-webkit-user-select:none;user-select:none}
+canvas#v{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline:0}canvas#v.drag{cursor:grabbing}
+.vig{position:fixed;inset:0;pointer-events:none;background:linear-gradient(#0002,#0000 14%,#0000 88%,#0002)}
+.pill{background:var(--panel);border:1px solid var(--line);border-radius:14px;backdrop-filter:blur(12px)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;border-radius:10px;min-height:40px;padding:0 14px}button:hover{background:#ffffff1c}button:focus-visible{outline:2px solid var(--go);outline-offset:1px}
+#name{position:fixed;left:20px;top:18px;padding:10px 16px}#name b{font-weight:650;font-size:16px;display:block}#name span{color:var(--dim);font-size:12px}
+#bar{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:4px;padding:5px;white-space:nowrap}
+#bar .main{background:var(--go);color:#1b1505;font-weight:650}#bar .main:hover{background:#ffc75f}
+#places{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);padding:8px;display:none;grid-template-columns:repeat(3,minmax(128px,1fr));gap:6px;width:min(560px,calc(100vw - 24px));max-height:60vh;overflow:auto}
+#places{scrollbar-width:thin;scrollbar-color:#ffffff40 transparent}#places.on{display:grid}#places button{padding:0;overflow:hidden;text-align:left;min-height:0}#places img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:9px}#places span{display:block;padding:6px 6px 7px;font-size:13px}#places .on span{color:var(--go)}
+#tour{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);padding:12px 14px;width:min(400px,calc(100vw - 24px));display:none}#tour.on{display:block}
+#seg{display:flex;gap:4px;margin-bottom:8px}#seg i{flex:1;height:3px;border-radius:2px;background:#ffffff30;overflow:hidden}#seg i b{display:block;height:100%;width:0;background:var(--go)}
+#tour .r{display:flex;align-items:center;gap:4px}#tn{flex:1;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#tc{color:var(--go);margin-right:8px;font-variant-numeric:tabular-nums}#tour button{padding:0 11px}
+#map{position:fixed;right:20px;top:18px;padding:8px;line-height:0}#map canvas{width:232px;cursor:pointer}#map.off{display:none}
+#here{position:fixed;left:50%;top:20px;transform:translateX(-50%);padding:8px 14px;opacity:0;transition:opacity .4s;pointer-events:none}#here.on{opacity:1}
+#load{position:fixed;inset:0;display:grid;place-items:center;background:#0e0f10;z-index:9;transition:opacity .7s;background-size:cover;background-position:center}#load.gone{opacity:0;pointer-events:none}
+#load div{width:min(300px,80vw);padding:16px 18px}#load p{margin:0 0 10px}#load u{display:block;height:4px;border-radius:2px;background:#ffffff26;overflow:hidden}#load u i{display:block;height:100%;width:0;background:var(--go);transition:width .2s}
+#ring{position:fixed;width:44px;height:18px;margin:-9px 0 0 -22px;border:2px solid #fff;border-radius:50%;opacity:0;pointer-events:none;box-shadow:0 0 6px #0008;transition:opacity .15s}
+@media(max-width:700px){body:has(#tour.on) #map{display:none}#map{top:auto;bottom:84px;right:12px}#map canvas{width:150px}#name{left:12px;top:12px}#places{grid-template-columns:repeat(2,1fr)}#here{top:80px}button{padding:0 11px}#bf{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><canvas id="v" tabindex="0" aria-label="3D view of the office. Drag to look, arrow keys to walk."></canvas><div class="vig"></div><div id="ring"></div>
+<div id="name" class="pill"><b>Powai Office</b><span>3D model from one phone video</span></div><div id="here" class="pill"></div><div id="map" class="pill"><canvas id="m"></canvas></div>
+<div id="places" class="pill"></div>
+<div id="bar" class="pill"><button class="main" id="bt">Take the tour</button><button id="bp" aria-expanded="false">Places</button><button id="bo">Top view</button><button id="bm">Map</button><button id="bf">Full screen</button></div>
+<div id="tour" class="pill"><div id="seg"></div><div class="r"><span id="tc"></span><span id="tn"></span><button id="tb" aria-label="Previous place">‹</button><button id="tp">Pause</button><button id="tf" aria-label="Next place">›</button><button id="tx">End</button></div></div>
+<div id="load"><div class="pill"><p id="lt">Opening the office…</p><u><i id="lb"></i></u></div></div>
+<!--DATA--><!--GLB--><script type="module">/*JS*/</script></body></html>

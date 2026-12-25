@@ -1,0 +1,5 @@
+* -text
+Powai-Office-Plant.html filter=lfs diff=lfs merge=lfs -text
+Powai-Office-No-Backpack.html filter=lfs diff=lfs merge=lfs -text
+Powai-Office-Photoreal.html filter=lfs diff=lfs merge=lfs -text
+Powai-Office-Splat.html filter=lfs diff=lfs merge=lfs -text

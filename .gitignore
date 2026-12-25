@@ -1,0 +1,6 @@
+# private key of the local AR server (made again automatically on each computer)
+AR-Navigation/cert/
+# phone videos, 3-4 GB each: larger than GitHub accepts
+Route-Files/*.MOV
+.vercel/
+.claude/settings.local.json

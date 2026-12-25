@@ -1,0 +1,4 @@
+Parts made by others, all free to use:
+- XFeat (finding details in pictures), Apache-2.0, https://github.com/verlab/accelerated_features
+- ONNX Runtime Web (runs XFeat in the browser), MIT, https://github.com/microsoft/onnxruntime
+- qrcode-generator (the QR code), MIT, https://github.com/kazuhikoarase/qrcode-generator
